@@ -1,4 +1,4 @@
-# 📘 Learn Technical Writing
+# 📘 Learning Technical Writing
 
 A repository to document my journey learning technical writing.
 
